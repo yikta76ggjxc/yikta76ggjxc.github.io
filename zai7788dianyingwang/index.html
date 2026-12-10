@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7788电影网_高清电影在线观看_影视资源分享平台</title>
+<meta name="description" content="7788电影网是专注高清影视资源在线观看的平台，提供最新电影、热门剧集、经典片库与影评资讯，界面清爽、导航清晰，随时发现好片。">
+<meta name="keywords" content="7788电影网,高清电影在线观看,影视资源分享,电影网站">
+<meta name="author" content="7788电影网">
+<link rel="canonical" href="https://www.7788dianying.com/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2c88c4;
+  --brand-deep:#123a58;
+  --accent:#e8a33d;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ink:#1d2b36;
+  --ink-soft:#4a5c6b;
+  --line:#d9e3ec;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,88,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+ul{list-style:none;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0;}
+.skip-link:focus{left:0;color:#fff;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:linear-gradient(100deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff;box-shadow:0 2px 14px rgba(18,58,88,.22);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:.5px;color:#fff;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.logo:hover{color:#fff;text-decoration:none;}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);
+  color:#fff;font-size:.95rem;padding:.45rem .8rem;border-radius:9px;cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--accent);outline-offset:2px;}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;color:#eaf3fa;padding:.42rem .8rem;border-radius:9px;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:rgba(255,255,255,.16);color:#fff;text-decoration:none;}
+.main-nav a.active{background:var(--accent);color:#2a1a02;font-weight:600;}
+.search-box{display:flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.16);border-radius:10px;padding:.28rem .3rem .28rem .7rem;}
+.search-box input{
+  border:none;background:transparent;color:#fff;font-size:.92rem;width:11rem;padding:.3rem 0;outline:none;
+}
+.search-box input::placeholder{color:#d6e6f3;}
+.search-box button{
+  border:none;background:var(--accent);color:#2a1a02;font-weight:700;border-radius:8px;
+  padding:.34rem .8rem;font-size:.9rem;cursor:pointer;transition:filter .2s;
+}
+.search-box button:hover{filter:brightness(1.08);}
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eaf2f9 0%,#f4f7fa 55%,#e6f0f8 100%);
+  padding:3rem 0 2.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:2.05rem;line-height:1.4;color:var(--brand-deep);margin-bottom:1rem;}
+.hero h1 em{font-style:normal;color:var(--brand-2);}
+.hero p{color:var(--ink-soft);margin-bottom:1.4rem;font-size:1.02rem;}
+.btn-group{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:11px;font-weight:600;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;border:2px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-visual{background:#fff;border-radius:18px;padding:.7rem;box-shadow:var(--shadow);}
+.hero-visual img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-badge{
+  display:inline-flex;gap:.5rem;align-items:center;background:rgba(44,136,196,.12);
+  color:var(--brand-deep);font-size:.86rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+/* sections */
+section{padding:3rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{font-size:1.6rem;color:var(--brand-deep);margin-bottom:.5rem;position:relative;padding-left:1rem;}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.28em;width:6px;height:1.05em;border-radius:3px;background:var(--accent);}
+.sec-head p{color:var(--ink-soft);font-size:.98rem;max-width:56rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.5rem;}
+.card-body p{color:var(--ink-soft);font-size:.93rem;flex:1;}
+.tag-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.8rem;}
+.tag{background:#eaf2f9;color:var(--brand);font-size:.78rem;padding:.18rem .62rem;border-radius:999px;font-weight:600;}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1.1rem;font-size:.9rem;cursor:pointer;transition:all .18s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.movie-item.hidden{display:none;}
+/* list rows */
+.news-list{display:flex;flex-direction:column;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:flex;gap:1.1rem;align-items:flex-start;transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c3d8e8;}
+.news-date{
+  flex:0 0 auto;background:var(--brand-deep);color:#fff;border-radius:10px;
+  padding:.4rem .6rem;text-align:center;min-width:4.2rem;line-height:1.3;
+}
+.news-date b{display:block;font-size:1.15rem;}
+.news-date span{font-size:.76rem;opacity:.85;}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;color:var(--brand-deep);}
+.news-item p{font-size:.9rem;color:var(--ink-soft);}
+/* about */
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-wrap img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.3rem;font-weight:600;color:var(--brand-deep);font-size:1rem;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .2s;}
+.faq details[open] summary::after{content:"−";}
+.faq summary:hover{background:#f2f8fc;}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq p{padding:0 1.3rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+/* comment / interaction */
+.interact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.action-row{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#f2f8fc;border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:999px;padding:.45rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:all .18s;font-weight:600;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#e8f3fb;}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.comment-toggle{margin-top:1rem;}
+.comment-list{margin-top:1rem;display:none;flex-direction:column;gap:.8rem;}
+.comment-list.open{display:flex;}
+.comment{background:#f6fafd;border-left:3px solid var(--brand-2);border-radius:8px;padding:.7rem 1rem;font-size:.92rem;}
+.comment b{color:var(--brand-deep);}
+.comment span{color:var(--ink-soft);}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:999;
+  box-shadow:0 8px 24px rgba(18,58,88,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c8dbe9;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c8dbe9;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.45rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.15);padding-top:1.1rem;text-align:center;font-size:.84rem;color:#9dbdd4;}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-wrap{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero h1{font-size:1.8rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding-top:.6rem;border-top:1px solid rgba(255,255,255,.25);margin-top:.4rem;}
+  .main-nav a{padding:.6rem .8rem;}
+  .search-box{width:100%;}
+  .search-box input{flex:1;width:auto;}
+  .grid-3,.grid-2,.stats{grid-template-columns:1fr;}
+  .hero{padding:2.1rem 0 1.8rem;}
+  .hero h1{font-size:1.5rem;}
+  section{padding:2.2rem 0;}
+  .sec-head h2{font-size:1.35rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem;}
+  .news-item{flex-direction:column;gap:.7rem;}
+  .news-date{min-width:0;display:inline-flex;gap:.35rem;align-items:baseline;padding:.3rem .7rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="7788电影网 首页">7788<span>电影网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">影视片库</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#interact">互动专区</a></li>
+      </ul>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="skip-link">搜索影片</label>
+      <input type="search" id="siteSearch" placeholder="搜索影片、剧集或影评…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">✦ 高清影视 · 一站直达</span>
+        <h1>在<em>7788电影网</em>发现值得一看的高清好片</h1>
+        <p>7788电影网致力于为影迷搭建一个清晰、轻快的影视资源浏览空间。我们整理电影、剧集与纪录片的分类资料，配套影评速递与故事解析，让你在庞大的片海中少走弯路，快速锁定今晚想看的那一部。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#library">浏览影视片库</a>
+          <a class="btn btn-ghost" href="#news">查看资讯速递</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院大银幕与观众观看高清电影的现场画面" loading="lazy" width="800" height="500">
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="library">
+    <div class="container">
+      <div class="sec-head">
+        <h2>影视片库精选</h2>
+        <p>按题材快速筛选，7788电影网为每一部作品准备了简明介绍与推荐理由。以下为近期编辑重点整理的高清影视条目，点击标签可切换类型。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按题材筛选影片">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="剧情">剧情</button>
+        <button class="filter-btn" data-filter="悬疑">悬疑</button>
+        <button class="filter-btn" data-filter="科幻">科幻</button>
+        <button class="filter-btn" data-filter="纪录">纪录</button>
+      </div>
+
+      <div class="grid-3" id="movieGrid">
+        <article class="card movie-item" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="剧情电影中人物在街头对话的场景剧照" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《长街晚风》</h3>
+            <p>一部关于城市变迁与家庭记忆的剧情片。影片用细腻的长镜头记录三代人的生活片段，适合在安静的夜晚慢慢观看。</p>
+            <div class="tag-row"><span class="tag">剧情</span><span class="tag">家庭</span><span class="tag">口碑佳作</span></div>
+          </div>
+        </article>
+
+        <article class="card movie-item" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=640&q=70" alt="悬疑影片中昏暗走廊与灯光营造紧张氛围的场景" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《第七码头》</h3>
+            <p>港口气息浓厚的悬疑作品，案件线索层层递进。7788电影网编辑认为，它的节奏控制与配乐是同类题材中的亮点。</p>
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">犯罪</span><span class="tag">烧脑</span></div>
+          </div>
+        </article>
+
+        <article class="card movie-item" data-type="科幻">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=70" alt="科幻电影风格的星云与太空景象" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《静默轨道》</h3>
+            <p>以深空探索为背景的科幻故事，探讨人类在孤独环境里的选择。视觉设计克制而富有想象，值得在大屏上观看。</p>
+            <div class="tag-row"><span class="tag">科幻</span><span class="tag">太空</span><span class="tag">视效</span></div>
+          </div>
+        </article>
+
+        <article class="card movie-item" data-type="纪录">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="自然纪录片中山脉与云海的高清画面" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《山脊之上》</h3>
+            <p>自然纪录片，记录高原四季与野生动物的迁徙。画面质感出色，适合与家人一起观看，感受自然的辽阔与安静。</p>
+            <div class="tag-row"><span class="tag">纪录</span><span class="tag">自然</span><span class="tag">高清</span></div>
+          </div>
+        </article>
+
+        <article class="card movie-item" data-type="剧情">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="影院放映厅内观众专注观看剧情电影的场面" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《春分之后》</h3>
+            <p>一段关于重逢与告别的温柔叙事。影片对白不多，却用光影与海边的空镜传递情绪，是文艺片爱好者的选择。</p>
+            <div class="tag-row"><span class="tag">剧情</span><span class="tag">文艺</span><span class="tag">治愈</span></div>
+          </div>
+        </article>
+
+        <article class="card movie-item" data-type="悬疑">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="悬疑题材影片中的雨夜街道与霓虹灯光" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>《雨夜回声》</h3>
+            <p>以雨夜城市为舞台的悬疑短剧，多线叙事在最后一集收束。适合喜欢推理与反转的观众，注意别错过片尾彩蛋。</p>
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">短剧</span><span class="tag">反转</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" style="background:#eef5fa;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>影视资讯速递</h2>
+        <p>围绕影片动态、档期与幕后故事整理的资讯摘要。7788电影网以简明的方式呈现，帮助你了解近期值得关注的影视话题。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>05</b><span>12月</span></div>
+          <div>
+            <h3>冬季档影片类型趋于多元，剧情片与纪录片关注度上升</h3>
+            <p>从近期片单观察，观众对贴近生活的剧情片与自然纪录片的兴趣持续增加。7788电影网在片库中新增了多个专题合集，方便按情绪与场景挑选作品。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>02</b><span>12月</span></div>
+          <div>
+            <h3>经典影片修复版陆续上线，高清画质成为观影新期待</h3>
+            <p>多部口碑老片以修复后的高清版本重新进入观众视野。画质提升让老故事焕发新的观感，也让年轻影迷有机会系统了解经典作品。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>短剧热度延续，悬疑题材的多线叙事受到讨论</h3>
+            <p>短剧形式凭借紧凑节奏获得关注，悬疑类型尤其活跃。编辑在整理片库时，特别标注了叙事结构清晰、结尾收束完整的几部作品。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>11月</span></div>
+          <div>
+            <h3>家庭观影场景回暖，合家欢题材进入推荐位</h3>
+            <p>周末家庭一起观影的需求增加，动物题材与温情故事更受欢迎。7788电影网据此调整了首页推荐逻辑，让片库筛选更加直观。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <h2>关于7788电影网</h2>
+        <p>我们相信，找片这件事本身也可以很轻松。以下是我们对平台定位与内容整理的说明。</p>
+      </div>
+      <div class="about-wrap">
+        <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=720&q=70" alt="影迷在房间内使用笔记本浏览电影资料的工作场景" loading="lazy" width="720" height="540">
+        <div>
+          <h3 style="color:var(--brand-deep);margin-bottom:.7rem;">清晰的分类，克制的呈现</h3>
+          <p>7788电影网以影视资料整理为出发点，围绕电影、剧集、纪录片构建分类体系。我们不追求堆砌片名，而是关注每部作品的题材、风格与适合的观看场景，让浏览过程更有目的性。</p>
+          <p>在内容呈现上，平台坚持简洁的排版与稳定的加载。页面结构清晰、标签明确，方便影迷在手机上快速翻阅，也便于在桌面端沉浸式阅读影评与幕后故事。我们同时重视信息描述的真实性，避免夸大表达。</p>
+          <div class="stats">
+            <div class="stat"><b>12+</b><span>内容专题分类</span></div>
+            <div class="stat"><b>600+</b><span>影片资料条目</span></div>
+            <div class="stat"><b>40+</b><span>影评与解析</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef5fa;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于7788电影网的使用与内容，这里整理了影迷常问的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <details>
+          <summary>7788电影网提供哪些类型的影视内容？</summary>
+          <p>平台以电影、剧集和纪录片为主要分类，覆盖剧情、悬疑、科幻、纪录等常见题材，并通过专题合集帮助影迷按场景和情绪找片。</p>
+        </details>
+        <details>
+          <summary>如何快速找到自己想看的影片？</summary>
+          <p>你可以使用页面顶部的搜索框输入片名或关键词，也可以在影视片库中使用题材筛选按钮，结合标签快速缩小范围。</p>
+        </details>
+        <details>
+          <summary>影片的介绍与影评内容如何整理？</summary>
+          <p>从题材、风格、观看场景等角度进行简要归纳，尽量用平实的语言说明作品特点，方便影迷在短时间内判断是否适合自己。</p>
+        </details>
+        <details>
+          <summary>页面在手机上浏览体验怎么样？</summary>
+          <p>页面采用响应式布局，导航在移动端可折叠，图片自适应容器宽度，字号与按钮尺寸也针对触屏操作进行了调整，方便单手浏览。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section id="interact">
+    <div class="container">
+      <div class="sec-head">
+        <h2>影迷互动专区</h2>
+        <p>喜欢这一期的片单整理？点个赞、收藏本页或复制链接分享给朋友，也可以在评论区留下你的观影感受。</p>
+      </div>
+      <div class="interact-card">
+        <div class="action-row">
+          <button class="act-btn" id="likeBtn" aria-pressed="false">👍 点赞 <b id="likeCount">128</b></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="act-btn" id="shareBtn">📣 分享提示</button>
+          <button class="act-btn comment-toggle" id="commentBtn" aria-expanded="false">💬 展开评论</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment"><b>影迷小林：</b><span>片库的筛选做得很直观，周末找片省了不少时间。</span></div>
+          <div class="comment"><b>夜航船：</b><span>《静默轨道》的视觉确实值得大屏，期待更多科幻专题。</span></div>
+          <div class="comment"><b>阿北：</b><span>资讯速递更新挺勤，简介写得也比较克制，不浮夸。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>7788电影网</h3>
+        <p>一个面向影迷的影视资料整理与浏览平台，聚焦高清影视分类、影评速递与观影场景推荐，让找片与了解作品变得简单。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">影视片库</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#library">高清电影在线观看</a></li>
+          <li><a href="#library">悬疑短剧推荐</a></li>
+          <li><a href="#library">自然纪录片合集</a></li>
+          <li><a href="#news">影视资讯速递</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2026 7788电影网 · 影视资源分享平台 · 内容为资料整理与资讯速递</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"7788电影网",
+  "alternateName":"7788电影网 高清影视资源分享平台",
+  "url":"https://www.7788dianying.com/",
+  "description":"7788电影网是专注高清影视资源在线观看的平台，提供最新电影、热门剧集、经典片库与影评资讯，界面清爽、导航清晰，随时发现好片。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"7788电影网"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.7788dianying.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var movieItems=Array.prototype.slice.call(document.querySelectorAll('.movie-item'));
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){
+      showToast('请输入影片名称或关键词');
+      return;
+    }
+    var hit=0;
+    movieItems.forEach(function(item){
+      var text=item.textContent.toLowerCase();
+      var match=text.indexOf(q)>-1;
+      item.classList.toggle('hidden',!match);
+      if(match) hit++;
+    });
+    showToast(hit>0?('找到 '+hit+' 部相关影片'):'未找到匹配影片，试试其他关键词');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim().toLowerCase();
+    if(!q){
+      movieItems.forEach(function(item){item.classList.remove('hidden');});
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var type=btn.getAttribute('data-filter');
+      movieItems.forEach(function(item){
+        var match=(type==='all'||item.getAttribute('data-type')===type);
+        item.classList.toggle('hidden',!match);
+      });
+      searchInput.value='';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false, baseLikes=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢点赞，已加入你的喜欢':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.innerHTML=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已收藏本页，方便下次查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可分享给朋友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallbackCopy(url,done);});
+    }else{
+      fallbackCopy(url,done);
+    }
+  });
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');cb();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    showToast('分享提示：可点击「复制链接」后粘贴到聊天工具');
+  });
+
+  /* 评论展开 */
+  var commentBtn=document.getElementById('commentBtn');
+  var commentList=document.getElementById('commentList');
+  commentBtn.addEventListener('click',function(){
+    var open=commentList.classList.toggle('open');
+    commentBtn.setAttribute('aria-expanded',open?'true':'false');
+    commentBtn.textContent=open?'💬 收起评论':'💬 展开评论';
+    if(open) showToast('已展开影迷评论');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click',function(){
+      navLinks.forEach(function(l){l.classList.remove('active');});
+      link.classList.add('active');
+    });
+  });
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id=entry.target.id;
+          navLinks.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
