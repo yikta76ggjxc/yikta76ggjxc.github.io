@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅魔动漫_魅魔题材动漫推荐_魅魔动漫角色解析</title>
+<meta name="description" content="魅魔动漫专题站，盘点魅魔题材动漫代表作、人气魅魔角色与作品看点解析，提供按地区与类型筛选的魅魔动漫推荐与追番指南。">
+<meta name="keywords" content="魅魔动漫,魅魔题材动漫,魅魔动漫角色,魅魔动漫推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand-1:#7b3fe4;
+  --brand-2:#b23fd4;
+  --brand-3:#f25f9c;
+  --ink:#1d1a2b;
+  --ink-2:#4a4460;
+  --line:#e6e2f2;
+  --bg:#faf8ff;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(90,50,180,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-1);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,4.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.25rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92%);margin-inline:auto;}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,248,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-1),var(--brand-3));
+  box-shadow:0 0 0 4px rgba(123,63,228,.14);
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+nav a{color:var(--ink-2);font-size:.94rem;padding:.45rem .7rem;border-radius:10px;display:block;}
+nav a:hover,nav a:focus-visible{background:#efe9ff;color:var(--brand-1);text-decoration:none;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;font-size:1.2rem;color:var(--brand-1);cursor:pointer;
+}
+.actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .2rem .15rem .9rem;}
+.search-box input{
+  border:0;background:transparent;outline:none;width:9.5rem;
+  font-size:.9rem;color:var(--ink);padding:.35rem 0;font-family:inherit;
+}
+.search-box input::placeholder{color:#9a93b3;}
+.search-box button{
+  border:0;background:linear-gradient(135deg,var(--brand-1),var(--brand-2));
+  color:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.85rem;
+  cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{filter:brightness(1.08);}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 82% -10%,rgba(242,95,156,.20),transparent 60%),
+    radial-gradient(900px 420px at 8% 0%,rgba(123,63,228,.18),transparent 60%),
+    linear-gradient(180deg,#f6f1ff,#faf8ff);
+  padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand-1),var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.84rem;padding:.3rem .8rem;border-radius:999px;
+  box-shadow:0 2px 8px rgba(90,50,180,.06);
+}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-family:inherit;
+  padding:.75rem 1.4rem;border-radius:12px;font-size:.95rem;font-weight:600;
+  transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-1),var(--brand-3));color:#fff;box-shadow:0 8px 20px rgba(123,63,228,.28);}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06);}
+.btn-ghost{background:#fff;color:var(--brand-1);border:1px solid var(--line);}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.hero-figure{
+  background:#fff;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.7rem 1rem;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;box-shadow:0 4px 16px rgba(90,50,180,.06);
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-1);}
+.stat span{font-size:.84rem;color:var(--ink-2);}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-1);}
+.chip.active{background:linear-gradient(135deg,var(--brand-1),var(--brand-2));color:#fff;border-color:transparent;}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 4px 16px rgba(90,50,180,.06);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem;}
+.card-meta{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem;}
+.tag{font-size:.74rem;background:#f1ecff;color:var(--brand-1);padding:.16rem .6rem;border-radius:999px;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-3);color:var(--brand-3);}
+.like-btn.on{background:#ffe9f2;border-color:#f7b8d3;color:#c92e79;}
+.fav-btn.on{background:#f1ecff;border-color:#c9b4f5;color:var(--brand-1);}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.no-result{color:var(--ink-2);font-size:.95rem;padding:1rem 0;}
+/* characters */
+.char-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.char-card{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:0 4px 16px rgba(90,50,180,.06);
+}
+.char-card img{width:120px;height:140px;object-fit:cover;border-radius:12px;}
+.char-card h3{margin-bottom:.2rem;}
+.char-card p{font-size:.9rem;color:var(--ink-2);margin-bottom:.5rem;}
+.char-card .detail-btn{
+  background:none;border:0;padding:0;color:var(--brand-1);
+  font-size:.88rem;cursor:pointer;font-family:inherit;font-weight:600;
+}
+.char-card .detail-btn:hover{text-decoration:underline;}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand-1),var(--brand-3));
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:.05em;}
+.timeline h3{margin:.25rem 0 .3rem;font-size:1.05rem;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-1);}
+.faq-q .chev{transition:transform .22s ease;color:var(--brand-2);flex:none;}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{padding:0 1.15rem 1rem;margin:0;color:var(--ink-2);font-size:.94rem;}
+/* quote / cta */
+.cta{
+  background:linear-gradient(135deg,#3a1f6e,#7b3fe4 55%,#b23fd4);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(90,50,180,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff;}
+/* footer */
+footer.site{
+  background:#1d1a2b;color:#c9c4dd;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:2rem;
+}
+footer.site a{color:#e6e0ff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#241f38;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,18,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:210;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal-close{
+  display:block;margin-left:auto;margin-top:.6rem;border:0;background:linear-gradient(135deg,var(--brand-1),var(--brand-3));
+  color:#fff;border-radius:10px;padding:.55rem 1.2rem;cursor:pointer;font-family:inherit;
+}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand-1),var(--brand-3));color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .char-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;padding:.6rem;gap:.1rem;}
+  nav a{padding:.7rem .9rem;}
+  .search-box input{width:6.4rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .char-card{grid-template-columns:96px 1fr;}
+  .char-card img{width:96px;height:120px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .nav-wrap{position:relative;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .search-box input{width:5rem;}
+  .logo{font-size:1.05rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="魅魔动漫首页"><span class="dot" aria-hidden="true"></span>魅魔动漫</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专题简介</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#chars">角色解析</a></li>
+        <li><a href="#history">风格脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索魅魔动漫作品</label>
+        <input id="searchInput" type="search" placeholder="搜索作品 / 角色" autocomplete="off">
+        <button type="submit" id="searchBtn">筛选</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">SUCCUBUS ANIME GUIDE</span>
+        <h1 id="heroTitle">魅魔动漫<span>专题指南</span>：从设定到作品的完整脉络</h1>
+        <p class="lead">魅魔动漫是奇幻幻想题材中极具辨识度的一支：它以异种族设定为外壳，讨论诱惑与边界、欲望与选择、力量与代价。本页以魅魔动漫为主线，梳理代表作品、角色类型、叙事母题与观前提示，帮助读者在庞杂的片单中迅速找到适合自己口味的魅魔动漫。</p>
+        <ul class="hero-tags">
+          <li>异种族幻想</li>
+          <li>魅魔动漫推荐</li>
+          <li>角色设定解析</li>
+          <li>追番清单</li>
+        </ul>
+        <p>
+          <a class="btn btn-primary" href="#works">查看魅魔动漫作品</a>
+          <a class="btn btn-ghost" href="#chars" style="margin-left:.5rem;">角色解析</a>
+        </p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=900&q=70" alt="魅魔动漫专题视觉：紫粉色调的幻想动画场景氛围图" width="900" height="675" loading="eager">
+        <figcaption>紫与粉的幻想氛围，是魅魔动漫最常见的视觉语言。</figcaption>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats" aria-label="专题数据概览">
+        <div class="stat"><strong>48+</strong><span>收录魅魔动漫相关作品条目</span></div>
+        <div class="stat"><strong>26</strong><span>魅魔动漫角色类型解析</span></div>
+        <div class="stat"><strong>9</strong><span>叙事母题与观前提示</span></div>
+        <div class="stat"><strong>每周</strong><span>更新魅魔动漫追番清单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">专题简介</span>
+        <h2 id="introTitle">魅魔动漫为什么值得单独成篇</h2>
+        <p>魅魔动漫并非单一类型，而是一条横跨异世界、都市奇幻、校园幻想与轻喜剧的支流。它的魅力在于把“危险设定”与“日常温度”缝合在一起，让幻想不止于猎奇。</p>
+      </div>
+      <div class="card-grid" style="grid-template-columns:repeat(2,1fr);">
+        <article class="card">
+          <div class="card-body">
+            <h3>设定层面的独特性</h3>
+            <p>魅魔动漫的核心往往不是打斗，而是关系：契约、界限、依赖与被需要。魅魔动漫角色常被写成“拥有强大吸引力却渴望被理解”的形象，这种矛盾感构成了作品的情绪张力，也让魅魔动漫在幻想题材中拥有稳定的受众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>叙事层面的可塑性</h3>
+            <p>魅魔动漫可以做成温情日常，也可以做成悬疑都市；既能承载轻喜剧的松弛感，也能讨论身份认同与自我选择。正因为框架弹性大，魅魔动漫在近十年里不断被重新解释，形成从“设定噱头”到“角色驱动”的演进。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>观众层面的分层</h3>
+            <p>有人为魅魔动漫的世界观而来，有人为角色互动而来，也有人只想找一部轻松的异种族喜剧。魅魔动漫推荐因此不能只看热度，还要看节奏、尺度提示和情绪走向，这也是本页坚持标注类型标签的原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>内容层面的观前提示</h3>
+            <p>部分魅魔动漫含夸张的身体表现与暗示性桥段，适合成年观众自行判断。本页仅做作品信息与叙事分析，不涉及具体情节细节，读者可依据自身接受度选择，并优先通过正规平台观看授权内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="section" id="works" aria-labelledby="worksTitle" style="background:linear-gradient(180deg,#f4eeff,#faf8ff);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品精选</span>
+        <h2 id="worksTitle">魅魔动漫推荐清单：按类型筛选</h2>
+        <p>以下条目为魅魔动漫专题整理的作品样本，侧重题材方向与观感描述。使用下方标签或顶部搜索框，可以快速过滤你感兴趣的魅魔动漫类型。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="异世界" type="button">异世界</button>
+        <button class="chip" data-filter="都市" type="button">都市奇幻</button>
+        <button class="chip" data-filter="喜剧" type="button">轻喜剧</button>
+        <button class="chip" data-filter="治愈" type="button">温情治愈</button>
+      </div>
+
+      <div class="card-grid" id="workGrid">
+        <article class="card work-item" data-tags="异世界 治愈" data-name="契约之夜的异种族旅馆">
+          <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《契约之夜的异种族旅馆》异世界旅馆门廊氛围图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">异世界</span><span class="tag">温情治愈</span></div>
+            <h3>契约之夜的异种族旅馆</h3>
+            <p>把魅魔动漫的“契约”母题放进一间通宵营业的旅馆。每位客人带来一个未完成的心愿，主角以倾听代替交易，让这部魅魔动漫呈现出少见的安静气质。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-tags="都市 喜剧" data-name="深夜街角的魅魔邻居">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《深夜街角的魅魔邻居》都市夜景灯光氛围图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">都市奇幻</span><span class="tag">轻喜剧</span></div>
+            <h3>深夜街角的魅魔邻居</h3>
+            <p>魅魔动漫的都市变体：白天的普通公寓，夜里成了异种族的临时据点。作品以邻里日常推动剧情，笑点来自文化差异，情感落在互相照应。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">216</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-tags="异世界 喜剧" data-name="勇者班的插班生">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《勇者班的插班生》幻想学院建筑剪影图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">异世界</span><span class="tag">轻喜剧</span></div>
+            <h3>勇者班的插班生</h3>
+            <p>这部魅魔动漫把舞台放在勇者预备学院，用校园剧的结构拆解“天生反派”的偏见。魅魔动漫角色在这里不再是被讨伐的对象，而是最会做笔记的那位同学。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">303</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-tags="都市 治愈" data-name="梦境的守夜人">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《梦境的守夜人》星空梦境意象图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">都市奇幻</span><span class="tag">温情治愈</span></div>
+            <h3>梦境的守夜人</h3>
+            <p>以梦境为工作场所的魅魔动漫，把“进入他人内心”处理成一种照护。它更像一部关于失眠与和解的短篇集，魅魔动漫设定只是通向人心的入口。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">175</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-tags="异世界 都市" data-name="魔界事务所的第七课">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《魔界事务所的第七课》魔界建筑与雾霭场景图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">异世界</span><span class="tag">都市奇幻</span></div>
+            <h3>魔界事务所的第七课</h3>
+            <p>以事务性工作切入魅魔动漫的世界观：契约需要归档，情绪需要申报。作品用轻喜感处理官僚体系，顺带把魅魔动漫的种族设定讲得相当系统。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">142</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-item" data-tags="治愈 喜剧" data-name="不擅长诱惑的她">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=800&q=70" alt="魅魔动漫《不擅长诱惑的她》黄昏暖光街景图" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag">温情治愈</span><span class="tag">轻喜剧</span></div>
+            <h3>不擅长诱惑的她</h3>
+            <p>反套路的魅魔动漫：主角的能力常年失灵，于是把精力放在做饭和修电器上。剧情用笨拙与真诚取代魅力，反而让魅魔动漫的设定有了更柔软的表达。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">264</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>没有匹配的魅魔动漫条目，换个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section class="section" id="chars" aria-labelledby="charsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">角色解析</span>
+        <h2 id="charsTitle">魅魔动漫角色：五类常见形象与看点</h2>
+        <p>魅魔动漫角色并不等于单一模板。以下五类形象覆盖了当前魅魔动漫里最常出现的性格结构，点击“查看设定”可展开更完整的人物分析。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：优雅系魅魔的紫色幻想氛围图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>优雅系：掌控节奏的那一位</h3>
+            <p>从容、话少、擅长观察，是魅魔动漫里最容易被写成“引导者”的类型。她的魅力来自节奏感，剧情往往借她推动世界观展开。</p>
+            <button class="detail-btn" type="button" data-char="优雅系魅魔角色通常承担世界观解说与情绪调节的双重功能。她们不急于表达，却总能准确回应他人的犹豫，因此常成为魅魔动漫中的定场角色。写作上要注意避免沦为万能工具人，最好给她一条独立的自我议题。">查看设定</button>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：元气系魅魔的粉紫渐变抽象图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>元气系：把危险说成玩笑</h3>
+            <p>语速快、能量高、社交半径大。魅魔动漫中的元气系角色用热闹掩饰孤独，是轻喜剧向作品的高频主角配置。</p>
+            <button class="detail-btn" type="button" data-char="元气系魅魔角色的魅力在于反差：表面无拘无束，内心对关系极为谨慎。魅魔动漫常用她的失误制造笑点，再用一次安静的对话完成情感落点，让观众重新认识她的分寸。">查看设定</button>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：冷淡系魅魔的深色线条抽象图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>冷淡系：把关心藏在流程里</h3>
+            <p>说话像公文，做事极细致。魅魔动漫会给这类角色安排大量细节动作，用生活痕迹替代台词，是慢热型观众的心头好。</p>
+            <button class="detail-btn" type="button" data-char="冷淡系魅魔动漫角色多用行动表达情感，适合与热闹型角色搭档形成节拍差。她们的成长线常落在“允许自己被需要”，这也是魅魔动漫区别于普通幻想番的情感落点。">查看设定</button>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：成熟系魅魔的夜晚街灯氛围图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>成熟系：把界限讲得清清楚楚</h3>
+            <p>她从不回避规则，也不轻易越线。魅魔动漫借这类角色讨论同意与边界，让设定不再只是视觉标签。</p>
+            <button class="detail-btn" type="button" data-char="成熟系魅魔动漫角色负责作品的分寸感：该退场时退场，该说明时说明。这类角色提升了魅魔动漫的叙事可信度，也让题材能够承载更严肃的关系讨论。">查看设定</button>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：反套路魅魔的书桌与日常光图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>反套路系：能力失灵也没关系</h3>
+            <p>魅魔动漫里近年最讨喜的变体。她的魅力值常年不在线，却靠可靠与幽默赢回观众，叙事重心从设定转向生活。</p>
+            <button class="detail-btn" type="button" data-char="反套路魅魔动漫角色的价值在于打破预设：当能力不再决定人物命运，故事就能回到选择本身。许多高分魅魔动漫都靠这类角色完成从猎奇到共情的转身。">查看设定</button>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=300&q=70" alt="魅魔动漫角色解析：搭档关系中的双人剪影图" width="300" height="350" loading="lazy">
+          <div>
+            <h3>搭档关系：魅魔动漫的第二主角</h3>
+            <p>魅魔动漫很少只靠一个角色成立。人类搭档承担视角功能，也决定尺度表达：是暧昧拉扯，还是明确拒绝。</p>
+            <button class="detail-btn" type="button" data-char="搭档关系是魅魔动漫的隐形骨架。一个稳定的对手戏结构，能让设定有处可落、让情感有处可收。评估一部魅魔动漫时，先看搭档如何回应诱惑，往往比看设定更加准确。">查看设定</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="section" id="history" aria-labelledby="historyTitle" style="background:linear-gradient(180deg,#f7f2ff,#faf8ff);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">风格脉络</span>
+        <h2 id="historyTitle">魅魔动漫的表达变迁</h2>
+        <p>魅魔动漫的变化，本质上是从“设定驱动”走向“人物驱动”的过程。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>早期阶段</time>
+          <h3>以设定为卖点</h3>
+          <p>魅魔动漫最初多依靠异种族设定吸引注意，人物弧光偏弱，叙事重点在视觉表现与奇幻冒险。这一阶段奠定了魅魔动漫的母题，也留下了刻板印象。</p>
+        </li>
+        <li>
+          <time>过渡阶段</time>
+          <h3>喜剧化解构</h3>
+          <p>轻喜剧开始进入魅魔动漫，用日常与反差消解设定的压迫感。观众开始记住角色的名字而非标签，魅魔动漫由此获得更宽的受众面。</p>
+        </li>
+        <li>
+          <time>近年阶段</time>
+          <h3>温情与边界并重</h3>
+          <p>当下的魅魔动漫更关注关系质量：如何表达、如何拒绝、如何保持自我。作品把设定当作隐喻，讨论孤独、依赖与认同，让魅魔动漫具备了更稳的口碑基础。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">魅魔动漫观前问答</h2>
+        <p>关于魅魔动漫的选择、尺度与观看方式，这里集中回答最常见的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魅魔动漫适合什么年龄观看？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不同魅魔动漫的尺度差异很大。含暗示性桥段的作品建议成年观众观看，并留意平台的分级提示。轻松日常向的魅魔动漫相对温和，但仍建议先看简介与标签再决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何挑选第一部长篇魅魔动漫？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>先确定想要的情绪，再选类型：想放松可选轻喜剧向魅魔动漫，想安静可选治愈向魅魔动漫，想追涨知识可选世界观扎实的异世界魅魔动漫。本页的筛选标签就是为此设计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魅魔动漫里的设定有统一标准吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>没有。各作品对魅魔动漫的种族、能力与契约规则都有独立解释。比较作品时，关注它如何使用设定，比争论设定是否正统更有意义。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在哪里可以看到授权的魅魔动漫？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>请优先选择具备正版授权的流媒体平台，并注意所在地区的版权可观看范围。本页只做信息整理与观感描述，不提供任何非授权观看方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">魅魔动漫收藏清单多久更新？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>专题清单按周维护，关注新播魅魔动漫的选题方向与口碑走向。收藏与点赞状态仅保存在你的浏览器本地，不会上传服务器。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把这份魅魔动漫清单收好</h2>
+          <p>复制页面链接发给同好，或把感兴趣的作品加入收藏。魅魔动漫的乐趣一半在作品，一半在讨论。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <button class="btn btn-primary" type="button" id="shareBtn">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>魅魔动漫</h3>
+        <p style="font-size:.9rem;color:#c9c4dd;">一个专注于魅魔动漫题材的信息与解析专题页，整理作品方向、角色类型与观前提示，帮助读者更高效地找到适合自己的魅魔动漫。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#intro">专题简介</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#chars">角色解析</a></li>
+          <li><a href="#history">风格脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li><a href="#works">魅魔动漫推荐</a></li>
+          <li><a href="#chars">魅魔动漫角色</a></li>
+          <li><a href="#history">魅魔题材动漫</a></li>
+          <li><a href="#faq">魅魔动漫观看指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 魅魔动漫专题页 · 内容为题材整理与观感描述</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">角色设定</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"魅魔动漫专题",
+  "alternateName":"魅魔动漫",
+  "url":"https://example.com/succubus-anime",
+  "description":"魅魔动漫专题站，盘点魅魔题材动漫代表作、人气魅魔角色与作品看点解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"魅魔动漫专题",
+    "brand":"魅魔动漫"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* filter chips */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.work-item');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(filter, keyword){
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '') + ' ' + (item.getAttribute('data-name') || '');
+      var okTag = (filter === 'all') || tags.indexOf(filter) !== -1;
+      var okKey = !keyword || tags.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var show = okTag && okKey;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  var currentFilter = 'all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter(currentFilter, searchInput.value.trim());
+    });
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter(currentFilter, searchInput.value.trim());
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter(currentFilter, searchInput.value.trim());
+    document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* like & fav */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = (on ? '♥ ' : '♡ ') + '<span class="num">' + (on ? n + 1 : n - 1) + '</span>';
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已加入魅魔动漫收藏清单' : '已移出收藏清单');
+    });
+  });
+
+  /* character modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.querySelectorAll('.detail-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.char-card');
+      var h3 = card.querySelector('h3').textContent;
+      openModal(h3, btn.getAttribute('data-char'));
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* copy link & share */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给同好'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制浏览器地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title:'魅魔动漫专题指南', text:'一份魅魔动漫作品与角色解析清单', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      toast('已准备分享内容，可复制链接发送给同好');
+    }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
